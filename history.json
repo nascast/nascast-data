@@ -1,13 +1,5 @@
 [
   {
-    "date": "2024-12-02",
-    "health": 82.0,
-    "regime": "BULL",
-    "P_bull": 0.7794,
-    "P_bear": 0.1397,
-    "edge": 0.6397
-  },
-  {
     "date": "2024-12-03",
     "health": 77.9,
     "regime": "BULL",
@@ -4030,5 +4022,13 @@
     "P_bull": 0.1912,
     "P_bear": 0.5221,
     "edge": 0.3309
+  },
+  {
+    "date": "2026-12-07",
+    "health": 39.0,
+    "regime": "CORRECTION",
+    "P_bull": 0.2059,
+    "P_bear": 0.4265,
+    "edge": 0.2206
   }
 ]

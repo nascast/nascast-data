@@ -1,132 +1,132 @@
 {
-  "P_bull": 0.1912,
-  "P_bear": 0.5221,
-  "P_neutral": 0.2868,
-  "edge": 0.3309,
+  "P_bull": 0.2059,
+  "P_bear": 0.4265,
+  "P_neutral": 0.3676,
+  "edge": 0.2206,
   "bull_count": 2,
-  "bear_count": 6,
+  "bear_count": 5,
   "signals": [
     {
       "name": "sma_regime",
       "vote": 1,
       "weight": 0.18,
-      "reason": "SMA50=698.3 > SMA200=685.2 golden cross (+1.9%)",
+      "reason": "SMA50=696.3 > SMA200=685.4 golden cross (+1.6%)",
       "label": "Long-term trend",
       "basis": "50-day vs 200-day moving average",
-      "plain": "The 50-day average sits 1.9% above the 200-day, the pattern traders call a golden cross."
+      "plain": "The 50-day average sits 1.6% above the 200-day, the pattern traders call a golden cross."
     },
     {
       "name": "ema200",
       "vote": -1,
       "weight": 0.14,
-      "reason": "price=654.4 < EMA200=679.8 (-3.7%)",
+      "reason": "price=644.2 < EMA200=679.4 (-5.2%)",
       "label": "Price vs long-term average",
       "basis": "Price vs its 200-day exponential average",
-      "plain": "Price is 3.7% below its 200-day average."
+      "plain": "Price is 5.2% below its 200-day average."
     },
     {
       "name": "macd_weekly",
       "vote": -1,
       "weight": 0.13,
-      "reason": "MACD weekly hist=-1.78% (bear momentum)",
+      "reason": "MACD weekly hist=-1.99% (bear momentum)",
       "label": "Weekly momentum",
       "basis": "MACD histogram on weekly bars",
       "plain": "Momentum on the weekly chart is fading."
     },
     {
       "name": "rsi",
-      "vote": -1,
+      "vote": 0,
       "weight": 0.11,
-      "reason": "RSI=43.6 (bear momentum <45)",
+      "reason": "RSI=45.4 (neutral 45-55)",
       "label": "Overbought or oversold",
       "basis": "14-day Relative Strength Index",
-      "plain": "RSI is 44, with sellers in control."
+      "plain": "RSI is 45, with neither side stretched."
     },
     {
       "name": "mom_ensemble",
       "vote": -1,
       "weight": 0.16,
-      "reason": "ensemble BEAR (2/3): 1M=-5.4%\u2193 3M=-9.0%\u2193 12M=+9.5%\u2013",
+      "reason": "ensemble BEAR (1/3): 1M=-0.4%\u2013 3M=-10.3%\u2193 12M=+4.5%\u2013",
       "label": "Momentum across timeframes",
       "basis": "Returns over 1, 3 and 12 months",
-      "plain": "Losing ground: down 5.4% this month, down 9.0% over three months and up 9.5% over the past year."
+      "plain": "Losing ground: down 0.4% this month, down 10.3% over three months and up 4.5% over the past year."
     },
     {
       "name": "mom5",
-      "vote": 1,
+      "vote": -1,
       "weight": 0.08,
-      "reason": "mom5d=+0.5% (bull)",
+      "reason": "mom5d=-2.1% (bear)",
       "label": "This week's momentum",
       "basis": "5-day price change",
-      "plain": "Up 0.5% over the last five days."
+      "plain": "Down 2.1% over the last five days."
     },
     {
       "name": "vix",
       "vote": 0,
       "weight": 0.11,
-      "reason": "VIX flat (-9.2% 5d, level=21.6)",
+      "reason": "VIX flat (+6.0% 5d, level=23.3)",
       "label": "Volatility direction",
       "basis": "5-day change in the VIX volatility index",
-      "plain": "Volatility is steady at 22."
+      "plain": "Volatility is steady at 23."
     },
     {
       "name": "vix_term",
       "vote": 0,
       "weight": 0.09,
-      "reason": "VIX/VXV=0.970 flat -- neutral",
+      "reason": "VIX/VXV=0.975 flat -- neutral",
       "label": "Near vs longer-term volatility",
       "basis": "VIX against 3-month VIX",
       "plain": "Near-term and three-month volatility are in line (ratio 0.97)."
     },
     {
       "name": "qqq_spy",
-      "vote": 0,
+      "vote": 1,
       "weight": 0.1,
-      "reason": "QQQ/SPY ratio flat (-0.2% 10d)",
+      "reason": "QQQ/SPY ratio +1.3% (10d) -- tech leading",
       "label": "Tech vs the broad market",
       "basis": "NASDAQ-100 vs S&P 500 over 10 days",
-      "plain": "Over ten days the NASDAQ-100 rose 1.5% against the S&P's rise of 1.7%."
+      "plain": "Over ten days the NASDAQ-100 rose 5.9% against the S&P's rise of 4.5%."
     },
     {
       "name": "sma20",
       "vote": -1,
       "weight": 0.07,
-      "reason": "price=654.4 < SMA20=659.8 (-0.8%)",
+      "reason": "price=644.2 < SMA20=659.2 (-2.3%)",
       "label": "Short-term trend",
       "basis": "Price vs its 20-day average",
-      "plain": "Price is 0.8% below its 20-day average."
+      "plain": "Price is 2.3% below its 20-day average."
     },
     {
       "name": "credit",
-      "vote": -1,
+      "vote": 0,
       "weight": 0.1,
-      "reason": "HYG/LQD ratio -0.41% (10d) -- credit widening, bear",
+      "reason": "HYG/LQD ratio flat (+0.23% 10d) -- neutral",
       "label": "Credit conditions",
       "basis": "High-yield vs investment-grade bonds (HYG/LQD)",
-      "plain": "Riskier corporate bonds are lagging safer ones, so lenders are turning cautious."
+      "plain": "Corporate credit markets are calm, with no clear lean."
     },
     {
       "name": "bonds",
       "vote": 0,
       "weight": 0.09,
-      "reason": "TLT +0.2% (10d) -- bonds neutral",
+      "reason": "TLT -1.0% (10d) -- bonds neutral",
       "label": "Bond flows",
       "basis": "20-year+ Treasuries (TLT) over 10 days",
       "plain": "Treasuries are flat, with no flight to safety."
     }
   ],
   "regime": "CORRECTION",
-  "conviction": "HIGH",
-  "health": 33.5,
-  "summary": "Trend weakening. Momentum weak. Risk-off pressure building.",
-  "drawdown_pct": -14.24,
+  "conviction": "MEDIUM",
+  "health": 39.0,
+  "summary": "Trend weakening. Momentum weak. Risk appetite healthy.",
+  "drawdown_pct": -15.65,
   "high_52w": 31361.37,
   "low_52w": 22841.42,
   "confirmed": true,
-  "qqq_price": 654.41,
-  "nasdaq_close": 26895.39,
-  "as_of": "2026-12-04T21:05:23+00:00",
-  "date": "2026-12-04",
+  "qqq_price": 644.16,
+  "nasdaq_close": 26454.18,
+  "as_of": "2026-12-07T21:05:17+00:00",
+  "date": "2026-12-07",
   "final": true,
   "feeds_ok": {
     "qqq": true,
@@ -138,13 +138,13 @@
     "tlt": true
   },
   "feed_dates": {
-    "qqq": "2026-12-04",
-    "vix": "2026-12-04",
-    "spy": "2026-12-04",
-    "vxv": "2026-12-04",
-    "hyg": "2026-12-04",
-    "lqd": "2026-12-04",
-    "tlt": "2026-12-04",
-    "ndx": "2026-12-04"
+    "qqq": "2026-12-07",
+    "vix": "2026-12-07",
+    "spy": "2026-12-07",
+    "vxv": "2026-12-07",
+    "hyg": "2026-12-07",
+    "lqd": "2026-12-07",
+    "tlt": "2026-12-07",
+    "ndx": "2026-12-07"
   }
 }
