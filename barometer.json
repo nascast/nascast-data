@@ -19,7 +19,7 @@
       "name": "ema200",
       "vote": -1,
       "weight": 0.14,
-      "reason": "price=669.3 < EMA200=676.3 (-1.0%)",
+      "reason": "price=669.6 < EMA200=676.3 (-1.0%)",
       "label": "Price vs long-term average",
       "basis": "Price vs its 200-day exponential average",
       "plain": "Price is 1.0% below its 200-day average."
@@ -37,7 +37,7 @@
       "name": "rsi",
       "vote": 1,
       "weight": 0.11,
-      "reason": "RSI=56.2 (bull momentum >55)",
+      "reason": "RSI=56.3 (bull momentum >55)",
       "label": "Overbought or oversold",
       "basis": "14-day Relative Strength Index",
       "plain": "RSI is 56, with buyers in control."
@@ -55,16 +55,16 @@
       "name": "mom5",
       "vote": 0,
       "weight": 0.08,
-      "reason": "mom5d=+0.0% (neutral \u00b10.5%)",
+      "reason": "mom5d=+0.1% (neutral \u00b10.5%)",
       "label": "This week's momentum",
       "basis": "5-day price change",
-      "plain": "Barely moved over five days (+0.0%)."
+      "plain": "Barely moved over five days (+0.1%)."
     },
     {
       "name": "vix",
       "vote": 0,
       "weight": 0.11,
-      "reason": "VIX flat (-1.7% 5d, level=17.0)",
+      "reason": "VIX flat (-2.9% 5d, level=16.9)",
       "label": "Volatility direction",
       "basis": "5-day change in the VIX volatility index",
       "plain": "Volatility is steady at 17."
@@ -73,7 +73,7 @@
       "name": "vix_term",
       "vote": 1,
       "weight": 0.09,
-      "reason": "VIX/VXV=0.885 contango (17.0/19.3) -- bull",
+      "reason": "VIX/VXV=0.879 contango (16.9/19.2) -- bull",
       "label": "Near vs longer-term volatility",
       "basis": "VIX against 3-month VIX",
       "plain": "Traders expect calmer conditions now than in three months' time, the normal and healthy pattern."
@@ -85,22 +85,22 @@
       "reason": "QQQ/SPY ratio +0.8% (10d) -- tech leading",
       "label": "Tech vs the broad market",
       "basis": "NASDAQ-100 vs S&P 500 over 10 days",
-      "plain": "Over ten days the NASDAQ-100 rose 6.8% against the S&P's rise of 6.0%."
+      "plain": "Over ten days the NASDAQ-100 rose 6.9% against the S&P's rise of 6.0%."
     },
     {
       "name": "sma20",
       "vote": 1,
       "weight": 0.07,
-      "reason": "price=669.3 > SMA20=659.2 (+1.5%)",
+      "reason": "price=669.6 > SMA20=659.2 (+1.6%)",
       "label": "Short-term trend",
       "basis": "Price vs its 20-day average",
-      "plain": "Price is 1.5% above its 20-day average."
+      "plain": "Price is 1.6% above its 20-day average."
     },
     {
       "name": "credit",
       "vote": 1,
       "weight": 0.1,
-      "reason": "HYG/LQD ratio +1.31% (10d) -- credit tightening, bull",
+      "reason": "HYG/LQD ratio +1.39% (10d) -- credit tightening, bull",
       "label": "Credit conditions",
       "basis": "High-yield vs investment-grade bonds (HYG/LQD)",
       "plain": "Riskier corporate bonds are outperforming safer ones, so lenders are relaxed."
@@ -109,25 +109,25 @@
       "name": "bonds",
       "vote": 1,
       "weight": 0.09,
-      "reason": "TLT -3.7% (10d) -- bonds selling, risk-on, bull",
+      "reason": "TLT -3.8% (10d) -- bonds selling, risk-on, bull",
       "label": "Bond flows",
       "basis": "20-year+ Treasuries (TLT) over 10 days",
-      "plain": "Long-dated Treasuries fell 3.7% over ten days, so money is leaving safety."
+      "plain": "Long-dated Treasuries fell 3.8% over ten days, so money is leaving safety."
     }
   ],
   "regime": "CORRECTION",
   "conviction": "NONE",
   "health": 48.2,
   "summary": "Trend weakening. Momentum flat. Risk appetite healthy.",
-  "drawdown_pct": -12.22,
+  "drawdown_pct": -12.14,
   "high_52w": 31361.37,
   "low_52w": 22841.42,
   "confirmed": true,
-  "qqq_price": 669.27,
-  "nasdaq_close": 27530.3,
-  "as_of": "2026-12-30T20:43:49+00:00",
+  "qqq_price": 669.63,
+  "nasdaq_close": 27555.18,
+  "as_of": "2026-12-30T21:05:21+00:00",
   "date": "2026-12-30",
-  "final": false,
+  "final": true,
   "feeds_ok": {
     "qqq": true,
     "vix": true,
